@@ -1,1 +1,1 @@
-Welcome to the okseider wiki!
+# 1. [Architecture](Architecture/index.md)
