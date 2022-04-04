@@ -1,1 +1,1 @@
-Here comes the architecture
+![Block Diagram](images/Architecture/block_diagram.drawio.svg)
