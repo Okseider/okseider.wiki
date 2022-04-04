@@ -1,1 +1,3 @@
-# 1. [Architecture](Architecture/index.md)
+# Table of Contents
+
+## 1. [Architecture](Architecture.md)
